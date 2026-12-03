@@ -890,7 +890,50 @@ img { max-width: 100%; height: auto; }
 
   <div class="card">
     <h3>💰 发票明细拆解（按日期）</h3>
-    <p>已归档 <b>16 张发票</b>（另有 2 张副本），合计 <b>¥9,302.45</b>。🔴 关键：<b>所有发票"医保统筹基金支付"均为 0.00</b>——即这些门诊费用医保一分未报，全部个人现金支付，故"医保后金额"＝账单金额。</p>
+    <p>已归档 <b>17 张发票</b>（16 张门诊 + 1 张住院电子票，另有 2 张门诊副本），合计 <b>¥37,537.51</b>。🔴 关键更新（12-03）：<b>住院票已经跨省异地医保直接结算</b>——统筹支付 ¥9,213.66、个人现金 ¥19,021.40（医保结算单与发票数字一致），满足"经医保结算"，重疾责任按 <b>100%</b> 赔付；门诊 16 张统筹仍为 0.00（个人全额现金），故门诊"医保后金额"＝账单金额。</p>
+    <div style="display:flex;flex-direction:column;gap:6px;margin:10px 0;font-size:12px">
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">11-26~30 住院</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden;display:flex"><div style="width:32.7%;background:#3b82f6"></div><div style="width:67.3%;background:#dc2626"></div></div>
+        <span style="width:92px;flex:none;text-align:right"><b>¥28,235.06</b></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">10-16 中日·穿刺</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:19.5%;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥5,496.60</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">10-15 中日·筛查</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:5.2%;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥1,466.37</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">10-29 东肿·特需</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:4.2%;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥1,188.00</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">10-07 积水潭</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:2.6%;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥721.30</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">10-17 中日·药</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:1%;min-width:3px;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥270.18</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">10-30 北三·诊</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:0.4%;min-width:3px;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥80.00</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px">
+        <span style="width:92px;flex:none;color:#334155">11-05 北三·诊</span>
+        <div style="flex:1;height:16px;background:#f1f5f9;border-radius:4px;overflow:hidden"><div style="width:0.4%;min-width:3px;height:100%;background:#f59e0b"></div></div>
+        <span style="width:92px;flex:none;text-align:right">¥80.00</span>
+      </div>
+      <div style="font-size:11px;color:#5a6c7d;margin-top:2px">🟦 医保统筹 ¥9,213.66 ｜ 🟥 个人现金 ¥19,021.40（住院条两段分色） ｜ 🟧 门诊全自费</div>
+    </div>
     <table class="info-table">
       <tr><th>日期</th><th>账单金额</th><th>医保后金额</th><th>支付类型</th><th>发票内容 / 项目明细</th></tr>
       <tr><td data-label="日期">10-07</td><td data-label="账单金额">¥621.30</td><td data-label="医保后金额">¥621.30</td><td data-label="支付类型">自费</td><td data-label="发票内容 / 项目明细"><b>积水潭</b>｜甲功八项(TPOAb/TGAb/TSH/TRAb/T4/T3/FT4/FT3)＋颈CT平扫/薄层＋甲状腺彩超＋静脉采血</td></tr>
@@ -909,9 +952,10 @@ img { max-width: 100%; height: auto; }
       <tr><td data-label="日期">10-29</td><td data-label="账单金额">¥328.00</td><td data-label="医保后金额">¥328.00</td><td data-label="支付类型">待核</td><td data-label="发票内容 / 项目明细"><b>东肿</b>｜心电图</td></tr>
       <tr><td data-label="日期">10-30</td><td data-label="账单金额">¥80.00</td><td data-label="医保后金额">¥80.00</td><td data-label="支付类型">待核</td><td data-label="发票内容 / 项目明细"><b>北医三院</b>｜门诊诊查费（普外·第二意见）</td></tr>
       <tr><td data-label="日期">11-05</td><td data-label="账单金额">¥80.00</td><td data-label="医保后金额">¥80.00</td><td data-label="支付类型">待核</td><td data-label="发票内容 / 项目明细"><b>北医三院</b>｜门诊诊查费（李欣·开住院单当日）</td></tr>
-      <tr><td data-label="合计" colspan="2"><b>全部费用</b></td><td data-label="总金额"><b>¥9,302.45</b></td><td data-label="明细" colspan="2">10-07 积水潭 ¥721.30 ｜ 10-15 中日 ¥1,466.37 ｜ 10-16 中日 ¥5,496.60 ｜ 10-17 中日 ¥270.18 ｜ 10-29 东肿 ¥1,188.00 ｜ 10-30+11-05 北医三院 ¥160.00</td></tr>
+      <tr><td data-label="日期">11-26~11-30</td><td data-label="账单金额">¥28,235.06</td><td data-label="医保后金额">¥19,021.40</td><td data-label="支付类型">医保·跨省结算</td><td data-label="发票内容 / 项目明细"><b>北医三院</b>｜住院收费票据（12-01 开票·电子）：统筹支付 ¥9,213.66、个人现金 ¥19,021.40；预缴 25,000 退 5,978.60；附费用明细清单 PDF（内容与票据后页重复，不另计）</td></tr>
+      <tr><td data-label="合计" colspan="2"><b>全部费用</b></td><td data-label="总金额"><b>¥37,537.51</b></td><td data-label="明细" colspan="2">门诊 ¥9,302.45（10-07 积水潭 ¥721.30 ｜ 10-15~17 中日 ¥7,233.15 ｜ 10-29 东肿 ¥1,188.00 ｜ 10-30+11-05 北医三院 ¥160.00）＋ 住院 ¥28,235.06（12-01 开票）</td></tr>
     </table>
-    <p style="margin-top:8px;">💡 说明：中日友好发票标"医保类型：异地医保"（医保已结算），但<b>统筹基金支付 0.00</b>、个人现金全额支付，原因是异地门诊统筹未覆盖/未达起付线；积水潭 10-07 直接走"自费"通道。提醒：这些门诊费将来走众民保"住院前后30天门急诊"报销时，<b>"是否经医保统筹结算"会影响赔付比例（经医保 100%、未经医保可能打折）</b>，报销前先跟保险公司确认口径。</p>
+    <p style="margin-top:8px;">💡 说明：中日友好发票标"医保类型：异地医保"（医保已结算），但<b>统筹基金支付 0.00</b>、个人现金全额支付，原因是异地门诊统筹未覆盖/未达起付线；积水潭 10-07 直接走"自费"通道。<b>✅ 12-02 条款复核定论：</b>走「重大疾病医疗责任」时，医院范围含<b>特需部/国际部/VIP部</b>，且特需部不支持医保结算的<b>赔付比例仍为 100%</b>（条款第 11 条）；北医三院 10-30/11-05 两张为医保结算票据。窗内 5 张门诊票（10-29 特需三张 + 10-30/11-05 普通两张）均按 <b>100%</b> 口径预估，无打折风险。</p>
   </div>
 
   <div class="warn-box">📝 报销三件套 = <b>门诊病历 + 发票 + 检查报告</b>，每次就诊缺一不可。以下是核对后的缺失项，对照补齐。</div>
@@ -940,30 +984,33 @@ img { max-width: 100%; height: auto; }
   <div class="warn-box">⚠️ <b>发票副本</b>（1016 诊察费60 副本、1017 西药费220.18 副本）：报销一般要<b>原件或电子发票</b>，确认原件/电子票还在。</div>
 
   <div class="highlight-box">
-    <h3>💡 门诊报销窗口（已按 11-26 实际住院日核定）</h3>
+    <h3>💡 门诊报销窗口 + 理赔预估定稿（12-03 更新）</h3>
     <p>
-      ✅ 已于 <b>11-26 住院手术</b>：30 天窗口起点 = <b>10-27</b>。<br>
-      窗内可报：10-29 东肿 ¥1,188 + 10-30/11-05 北医三院 ¥160，合计 <b>≈ ¥1,348</b>。<br>
-      ⚠️ 掉出窗口：10-07 积水潭 ¥721.30 + 10-15~10-17 中日 ¥7,233.15（住院日晚于当初倒推的最晚入院日 11-14~11-16）——提交时可附材料向保司争取，<b>但预期按"已掉窗"设，以保司审核为准</b>。
+      ✅ <b>11-26 住院手术、11-30 出院</b>：30 天窗口 = <b>10-27 ~ 12-30</b>。<br>
+      住院费（重疾医疗责任、经医保结算、免赔 0）：<b>¥19,021.40 × 100%</b>。<br>
+      窗内门诊：10-29 东肿 ¥1,188 + 10-30/11-05 北医三院 ¥160 = <b>¥1,348</b>（按 12-02 条款复核，特需+医保结算票均走 100%）。<br>
+      <b>预估到账合计 ≈ ¥20,369</b>（保司理算可能剔除个别项目如特需诊察费 500，属正常，以保司审核为准）。<br>
+      ⚠️ 掉出窗口（已定论）：10-07 积水潭 ¥721.30 + 10-15~10-17 中日 ¥7,233.15——其中 10-16 穿刺 ¥5,436.60 同时被"门诊手术"释义明确排除（活检/穿刺不算门诊手术），两条路都堵死，不再争取。<br>
+      📌 出院后窗口到 <b>12-30</b>：12 月复查（甲功/血钙/右叶超声）的门诊发票<b>留好，同因仍可报</b>。
     </p>
   </div>
 
   <div class="card">
-    <h3>📋 出院后理赔材料清单（11-30 新增）</h3>
+    <h3>📋 出院后理赔材料清单（12-03 更新）</h3>
     <ul class="checklist">
-      <li><span class="box"></span><b>住院发票 + 费用清单</b>（出院结算时打印齐全）</li>
-      <li><span class="box"></span><b>出院记录 / 出院小结</b>（病案室可复印盖章）</li>
-      <li><span class="box"></span><b>大病理报告</b>（出来后第一时间取，理赔和随访都要用）</li>
-      <li><span class="box"></span><b>诊断证明</b>（如需补开）</li>
-      <li><span class="box"></span>先确认<b>异地就医备案是否生效</b>：未走医保结算 → 商保赔付比例打折，先核结算单再提交</li>
+      <li>✅ <b>住院发票 + 费用明细清单</b>（12-01 电子票已到手归档；明细 PDF 为同一票据重复件）</li>
+      <li>✅ <b>诊断证明书</b>（11-30 盖章版到手：住院 11-26~30、手术 11-27 左叶+峡部切除+双侧VI区+左侧颈2-5区清扫+术中神经监测、治疗结果"治愈"）</li>
+      <li>✅ <b>大病理报告</b>（12-02 出报告：pT2N1bM0 Ⅱ期、清扫 39 枚转移 14 枚；12-03 正式版 PDF 到手）</li>
+      <li>✅ <b>医保结算单</b>（跨省异地就医直接结算成功：统筹 9,213.66 / 个人现金 19,021.40——"经医保结算"铁证，赔付不打折）</li>
+      <li>⬜ <b>出院记录 / 出院小结</b>（唯一待补：先拿诊断证明书试提交，保司要求补再走北医三院 APP「病案复印」在线邮寄，约一周）</li>
     </ul>
   </div>
 </div>
 
 <!-- FOOTER -->
 <div class="footer">
-  🩺 妈妈甲状腺就诊攻略 · 更新：2026-11-30 · 已脱敏，仅作家人内部参考<br>
-  出诊时间 / 陪护政策以医院官方实时信息为准，具体诊疗请遵医嘱 · 手术已完成（11-26 半切），转入随访阶段
+  🩺 妈妈甲状腺就诊攻略 · 更新：2026-12-03 · 已脱敏，仅作家人内部参考<br>
+  出诊时间 / 陪护政策以医院官方实时信息为准，具体诊疗请遵医嘱 · 大病理已出（Ⅱ期），理赔材料基本齐（仅差出院记录），进入提交阶段
 </div>
 
 </div>
